@@ -1,0 +1,78 @@
+.container {
+  display: flex;
+  justify-content: center;
+  border-radius: 10px;
+  flex-flow: row wrap;
+}
+
+
+.container .titleContainer {
+  display: flex;
+  justify-content: center;
+  place-items: center;  
+  gap: 2px;
+}
+
+.container img {
+  width: 24px;
+}
+
+.container h2 {
+  font-size: 18px;
+  color: #32241b;
+}
+
+.filtersCard {
+  background: #fffaf5;              
+  border-radius: 16px;
+  padding: 20px 24px;
+  max-width: 100%;
+}
+
+.filtersHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.filtersContent {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start; 
+  flex-wrap: wrap;
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 180px;
+}
+
+.filter label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+}
+
+.filter select {
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+  padding: 0 12px;
+  background: #fff;
+  font-size: 14px;
+  width: 100%; 
+}
+
+.filter input[type="range"] {
+  width: 100%;
+  background: transparent;
+  height: 20px; 
+}
+
+

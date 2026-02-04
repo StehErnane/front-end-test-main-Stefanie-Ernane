@@ -1,0 +1,50 @@
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container .padding{
+  justify-content: center;
+  padding: 26px 16px;
+  place-items: center;
+  width: 80%;
+}
+
+.container .adocaoResponsavel {
+  background-color: #ee862b1a;
+  place-items: center;
+  margin: 0px 0px 16px;
+  padding: 3px 16px;
+  font-size: 14px;
+  height: 32px;
+  width: 180px;
+  border-radius: 30px;
+  color: #ee862b;
+}
+
+span {
+  font-style: bold;
+  font-weight: 600;
+  display: center;
+  place-items: center;
+  height: 5vh; 
+}
+
+.container  h2 {
+  font-size: 36px;
+  font-style: bold;
+  font-weight: 700;
+  color: #32241b;
+  margin-bottom: 8px;
+}
+
+.container p {
+  font-size: 16px;
+  color: #847062;
+  margin-bottom: 24px;
+  text-align: center;
+  max-width: 600px;
+}

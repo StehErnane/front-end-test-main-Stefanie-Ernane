@@ -1,0 +1,80 @@
+.container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #847062;
+}
+
+.container > header {
+  width: 90%;
+  height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.container > header .headerContent {
+  display: flex;
+  align-items: center;
+  width: 100%;
+
+
+}
+
+.container .logo {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+h1 {
+  font-size: 20px;
+  font-style: bold;
+  font-weight: 700;
+  color: #32241b;
+}
+
+p {
+  font-size: 12px;
+  color: #847062;
+}
+
+.container .logoImage {
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 40px;
+  width: auto;
+}
+
+
+.container > header img {
+  height: 40px;
+  width: auto;
+}
+
+.adoptWithLove {
+  display: center;  
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  justify-content: end;
+  margin-left: auto; 
+}
+
+
+.container .adoptWithLove > img {
+  width: 12px;
+  height: 12px;
+  width: auto;
+}
+
+.container .adoptWithLove span {
+  justify-content: end;
+  align-items: center;
+  font-size: 14px;
+  color: #847062;
+}
